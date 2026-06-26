@@ -1,0 +1,10 @@
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\bin\Debug\netstandard2.0\cs-ecs-cpg.deps.json
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\bin\Debug\netstandard2.0\cs-ecs-cpg.dll
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\bin\Debug\netstandard2.0\cs-ecs-cpg.pdb
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.csproj.AssemblyReference.cache
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.AssemblyInfoInputs.cache
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.AssemblyInfo.cs
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.csproj.CoreCompileInputs.cache
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.dll
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs-cpg\obj\Debug\netstandard2.0\cs-ecs-cpg.pdb

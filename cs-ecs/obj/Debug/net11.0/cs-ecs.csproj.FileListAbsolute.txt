@@ -1,0 +1,11 @@
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.AssemblyInfoInputs.cache
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.AssemblyInfo.cs
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.csproj.CoreCompileInputs.cache
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\bin\Debug\net11.0\cs-ecs.deps.json
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\bin\Debug\net11.0\cs-ecs.dll
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\bin\Debug\net11.0\cs-ecs.pdb
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.dll
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\refint\cs-ecs.dll
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\cs-ecs.pdb
+C:\Users\wmsuporte\Projetos\cs-ecs\cs-ecs\obj\Debug\net11.0\ref\cs-ecs.dll

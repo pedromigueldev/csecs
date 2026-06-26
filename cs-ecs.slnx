@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="cs-ecs-cpg/cs-ecs-cpg.csproj" />
+  <Project Path="cs-ecs/cs-ecs.csproj" />
+</Solution>
